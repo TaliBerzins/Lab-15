@@ -8,6 +8,16 @@ To make a plot of function using matplotlib
 
 x = [1,2,3,5]
 y = [5,10,15,20]
+#Generate 500 angle angle values from 0 ro 4pi
+theta = np.linspace(0, 4 *np.pi, 500)
+#Radius increases with theta, 0.5 is determining how spread out the spiral is
+r = 0.5 * theta
+
+#Converts radius and theta to standard x and y coordinates
+x= r*np.cos(theta)
+y= r*np.sin(theta)
+plt.figure(figsize=(6, 6))
+plt.plot(x, y, label='Spiral', color='green', marker='o')
 
 plt.title("Spiral Graph")
 plt.xlabel("X")
