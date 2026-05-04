@@ -24,4 +24,10 @@ plt.xlabel("X")
 plt.ylabel("Y")
 plt.legend() # Shows the label 'Growth'
 plt.grid(True) # Adds a background grid
+
+
+# Save plot as PNG image
+plt.savefig("spiral_plot.png", dpi=300, bbox_inches="tight")
+
+# Show plot
 plt.show()
